@@ -62,3 +62,7 @@ reports/
 *.bak.*
 
 webapp/test-results/
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
